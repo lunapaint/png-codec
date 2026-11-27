@@ -33,6 +33,6 @@ export function parseChunk(ctx: IDecodeContext, header: IPngHeaderDetails, chunk
 
   return {
     type: 'tIME',
-    value: new Date(year, month, day, hour, minute, second)
+    value: new Date(Date.UTC(year, month - 1, day, hour, minute, second))
   };
 }
