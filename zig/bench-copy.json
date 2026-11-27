@@ -1,0 +1,101 @@
+{
+  "sink": 656567786,
+  "rows": [
+    {
+      "op": "decode",
+      "name": "128 flat",
+      "bytes": 150,
+      "copyMs": 0.14133984374999997,
+      "viewMs": 0.08732812500000042,
+      "copyOverheadMs": 0.05401171874999955
+    },
+    {
+      "op": "encode",
+      "name": "128 flat",
+      "bytes": 65536,
+      "copyMs": 0.32115493750000024,
+      "viewMs": 0.3120273437500005,
+      "copyOverheadMs": 0.009127593749999718
+    },
+    {
+      "op": "decode",
+      "name": "128 noise",
+      "bytes": 49481,
+      "copyMs": 0.6249492187500003,
+      "viewMs": 0.6135781250000001,
+      "copyOverheadMs": 0.011371093750000227
+    },
+    {
+      "op": "encode",
+      "name": "128 noise",
+      "bytes": 65536,
+      "copyMs": 2.9852396250000055,
+      "viewMs": 2.949875000000006,
+      "copyOverheadMs": 0.035364624999999705
+    },
+    {
+      "op": "decode",
+      "name": "512 flat",
+      "bytes": 390,
+      "copyMs": 1.3626771249999976,
+      "viewMs": 1.244096312499991,
+      "copyOverheadMs": 0.11858081250000652
+    },
+    {
+      "op": "encode",
+      "name": "512 flat",
+      "bytes": 1048576,
+      "copyMs": 4.989812499999971,
+      "viewMs": 4.908208249999973,
+      "copyOverheadMs": 0.08160424999999805
+    },
+    {
+      "op": "decode",
+      "name": "512 noise",
+      "bytes": 788366,
+      "copyMs": 9.5759579999999,
+      "viewMs": 9.54395850000003,
+      "copyOverheadMs": 0.03199949999986984
+    },
+    {
+      "op": "encode",
+      "name": "512 noise",
+      "bytes": 1048576,
+      "copyMs": 50.99933299999998,
+      "viewMs": 50.76995799999986,
+      "copyOverheadMs": 0.22937500000011823
+    },
+    {
+      "op": "decode",
+      "name": "1024 flat",
+      "bytes": 1152,
+      "copyMs": 5.377885500000048,
+      "viewMs": 4.95711474999996,
+      "copyOverheadMs": 0.4207707500000879
+    },
+    {
+      "op": "encode",
+      "name": "1024 flat",
+      "bytes": 4194304,
+      "copyMs": 19.538708000000042,
+      "viewMs": 19.58558400000038,
+      "copyOverheadMs": -0.046876000000338536
+    },
+    {
+      "op": "decode",
+      "name": "1024 noise",
+      "bytes": 3152100,
+      "copyMs": 39.2529169999998,
+      "viewMs": 38.5346669999999,
+      "copyOverheadMs": 0.7182499999998981
+    },
+    {
+      "op": "encode",
+      "name": "1024 noise",
+      "bytes": 4194304,
+      "copyMs": 207.2117500000004,
+      "viewMs": 205.05316700000003,
+      "copyOverheadMs": 2.1585830000003625
+    }
+  ]
+}

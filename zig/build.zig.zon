@@ -1,0 +1,12 @@
+.{
+    .name = .png_codec,
+    .version = "0.0.0",
+    .fingerprint = 0x5e3a8b8fd222555e,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}

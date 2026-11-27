@@ -1,0 +1,9 @@
+{
+  "name": "png-codec-zig",
+  "private": true,
+  "scripts": {
+    "build": "PATH=\"/tmp/zig-0.17.1:$PATH\" zig build wasm -Doptimize=ReleaseFast && tsc -p tsconfig.json",
+    "test": "PATH=\"/tmp/zig-0.17.1:$PATH\" zig build wasm -Doptimize=ReleaseFast && tsc -p tsconfig.json && mocha ../out-dev/../zig/out/test/**/*.js --diff false --timeout 20000",
+    "bench": "node bench/run.mjs"
+  }
+}
