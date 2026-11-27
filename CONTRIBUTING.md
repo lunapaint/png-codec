@@ -8,10 +8,19 @@ npm ci
 git submodule update --init --recursive
 ```
 
+## Compiling
+
+```sh
+npm run build
+# or
+npm run watch
+```
+
 ## Testing
 
 ```sh
-npm run watch
+npm test
+npm run lint
 ```
 
 ## Encoding an image
