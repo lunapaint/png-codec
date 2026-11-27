@@ -22,10 +22,10 @@ jobs:
         with:
           node-version: ${{ matrix.node-version }}
       - name: Install node dependencies
-        run: yarn
+        run: npm ci
       - name: Build
-        run: yarn build
+        run: npm run build
       - name: Lint
-        run: yarn lint
+        run: npm run lint
       - name: Unit tests
-        run: yarn test
+        run: npm test

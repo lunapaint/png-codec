@@ -23,7 +23,7 @@
     {
       "type": "shell",
       "label": "test",
-      "command": "yarn",
+      "command": "npm",
       "args": ["test"],
       "group": {
         "kind": "test",
